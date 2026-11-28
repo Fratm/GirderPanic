@@ -1,0 +1,34 @@
+# Stage 3 - elevators over a bottomless pit, bouncing springs up top
+name Lift Shaft
+goal reach
+player 50 628
+boss 60 150
+captive 260 80
+barrels 0
+fire 2
+springs 2.4
+spring_drop 500
+time 5000
+plat 0 628 140 628
+plat 0 500 142 500
+plat 202 520 298 520
+plat 202 400 298 400
+plat 202 280 298 280
+plat 362 540 560 540
+plat 362 420 560 420
+plat 362 300 560 300
+plat 440 220 560 220
+plat 420 628 560 628
+plat 0 150 470 150
+plat 180 80 340 80
+lift 170 200 640 -42 3 44
+lift 330 200 640 42 3 44
+ladder 60 500 628
+ladder 520 540 628
+ladder 440 420 540
+ladder 520 300 420
+ladder 500 220 300
+ladder 455 150 220
+ladder 320 80 150
+gem 250 280
+gem 100 500

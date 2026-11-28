@@ -1,0 +1,38 @@
+# Stage 2 - conveyor belts that reverse, an oil drum in the middle
+name Conveyor Works
+goal reach
+player 280 628
+boss 110 188
+captive 280 108
+oil 280 540
+barrels 3.2
+fire 4
+springs 0
+flip 7
+time 6000
+plat 0 628 560 628
+plat 0 540 236 540 45
+plat 244 540 316 540
+plat 324 540 560 540 -45
+plat 40 452 520 452 50
+plat 0 364 230 364 -45
+plat 330 364 560 364 45
+plat 40 276 520 276 -40
+plat 60 188 500 188
+plat 200 108 360 108
+ladder 60 540 628
+ladder 500 540 628
+ladder 150 452 540
+ladder 410 452 540
+ladder 80 364 452
+ladder 480 364 452
+ladder 200 276 364
+ladder 360 276 364
+ladder 100 188 276
+ladder 460 188 276
+ladder 220 108 188
+ladder 340 108 188
+hammer 70 452
+hammer 490 276
+gem 30 540
+gem 530 364

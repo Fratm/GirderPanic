@@ -1,0 +1,43 @@
+# Bonus stage - fast flipping conveyors and lots of fire
+name Belt Madness
+goal reach
+player 280 628
+boss 190 148
+captive 280 84
+oil 280 388
+barrels 2.8
+fire 5
+springs 0
+flip 4
+time 6000
+plat 0 628 560 628
+plat 0 548 260 548 55
+plat 300 548 560 548 55
+plat 30 468 530 468 -60
+plat 0 388 180 388 50
+plat 190 388 370 388
+plat 380 388 560 388 -50
+plat 30 308 530 308 60
+plat 0 228 260 228 -45
+plat 300 228 560 228 -45
+plat 160 148 400 148
+plat 220 84 340 84
+ladder 40 548 628
+ladder 520 548 628
+ladder 230 468 548
+ladder 330 468 548
+ladder 60 388 468
+ladder 500 388 468
+ladder 280 388 468 broken
+ladder 150 308 388
+ladder 410 308 388
+ladder 60 228 308
+ladder 500 228 308
+ladder 240 148 228
+ladder 320 148 228
+ladder 230 84 148
+ladder 330 84 148
+hammer 500 468
+hammer 60 228
+gem 520 548
+gem 40 308

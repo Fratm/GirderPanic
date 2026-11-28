@@ -1,0 +1,48 @@
+# Bonus stage - ten rivets, six fireballs
+name Rivet Fortress
+goal rivets
+player 280 628
+boss 280 148
+captive 280 84
+barrels 0
+fire 6
+springs 0
+time 7000
+plat 0 628 560 628
+plat 20 548 540 548
+plat 40 468 520 468
+plat 60 388 500 388
+plat 80 308 480 308
+plat 100 228 460 228
+plat 140 148 420 148
+plat 220 84 340 84
+rivet 80 548
+rivet 480 548
+rivet 100 468
+rivet 460 468
+rivet 120 388
+rivet 440 388
+rivet 140 308
+rivet 420 308
+rivet 160 228
+rivet 400 228
+ladder 40 548 628
+ladder 300 548 628
+ladder 520 548 628
+ladder 60 468 548
+ladder 220 468 548
+ladder 500 468 548
+ladder 80 388 468
+ladder 340 388 468
+ladder 480 388 468
+ladder 100 308 388
+ladder 260 308 388
+ladder 460 308 388
+ladder 120 228 308
+ladder 300 228 308
+ladder 440 228 308
+ladder 160 148 228
+ladder 400 148 228
+hammer 280 468
+hammer 200 308
+gem 280 388

@@ -1,0 +1,40 @@
+# Stage 4 - pull every rivet to bring the tower down
+name Rivet Tower
+goal rivets
+player 280 628
+boss 280 188
+captive 280 108
+barrels 0
+fire 5
+springs 0
+time 6000
+plat 0 628 560 628
+plat 40 540 520 540
+plat 60 452 500 452
+plat 80 364 480 364
+plat 100 276 460 276
+plat 120 188 440 188
+plat 200 108 360 108
+rivet 100 540
+rivet 460 540
+rivet 120 452
+rivet 440 452
+rivet 140 364
+rivet 420 364
+rivet 160 276
+rivet 400 276
+ladder 60 540 628
+ladder 280 540 628
+ladder 500 540 628
+ladder 80 452 540
+ladder 480 452 540
+ladder 100 364 452
+ladder 280 364 452
+ladder 460 364 452
+ladder 120 276 364
+ladder 440 276 364
+ladder 140 188 276
+ladder 420 188 276
+hammer 160 452
+hammer 400 276
+gem 280 364

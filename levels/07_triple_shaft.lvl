@@ -1,0 +1,33 @@
+# Bonus stage - three elevator shafts, springs drop on the left
+name Triple Shaft
+goal reach
+player 510 628
+boss 500 150
+captive 280 80
+barrels 0
+fire 2
+springs 2.2
+spring_drop 70
+time 6000
+plat 420 628 560 628
+plat 418 500 560 500
+plat 282 540 358 540
+plat 282 420 358 420
+plat 282 300 358 300
+plat 142 460 218 460
+plat 142 340 218 340
+plat 0 540 78 540
+plat 0 400 78 400
+plat 0 260 78 260
+plat 40 150 560 150
+plat 200 80 360 80
+lift 390 200 640 -40 3 44
+lift 250 200 640 45 3 44
+lift 110 200 640 -50 3 44
+ladder 500 500 628
+ladder 40 400 540
+ladder 30 260 400
+ladder 60 150 260
+ladder 220 80 150
+gem 320 420
+gem 180 340

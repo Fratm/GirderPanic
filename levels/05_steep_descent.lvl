@@ -1,0 +1,34 @@
+# Bonus stage - mirrored, steeper girders and faster barrels
+name Steep Descent
+goal reach
+player 480 626
+boss 500 180
+captive 380 100
+oil 28 630
+barrels 2.0
+fire 4
+springs 0
+time 5500
+plat 0 630 560 622
+plat 40 566 560 542
+plat 0 452 520 476
+plat 40 384 560 360
+plat 0 268 520 292
+plat 40 200 560 176
+plat 300 100 460 100
+ladder 120 562 628
+ladder 330 553 625 broken
+ladder 460 473 547
+ladder 200 461 559 broken
+ladder 80 382 456
+ladder 300 372 466
+ladder 480 290 364
+ladder 240 279 375 broken
+ladder 100 197 273
+ladder 360 185 285 broken
+ladder 330 100 187
+ladder 440 100 182
+hammer 40 454
+hammer 470 290
+gem 300 554
+gem 150 379
