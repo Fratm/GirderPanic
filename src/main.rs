@@ -39,6 +39,7 @@ fn setup_view() -> View {
     let off = vec2((sw - vw) / 2.0, (sh - vh) / 2.0);
     let dpi = screen_dpi_scale();
     let mut cam = Camera2D::from_display_rect(Rect::new(0.0, 0.0, W, H));
+    cam.zoom.y = -cam.zoom.y; // from_display_rect is set up for render targets; flip for the screen
     cam.viewport = Some((
         (off.x * dpi) as i32,
         (off.y * dpi) as i32,
@@ -553,11 +554,6 @@ async fn main() {
             let wait = if page.as_deref().map_or(false, |p| p.starts_with("demo")) { 14.0 } else { 3.0 };
             if shot_t > wait && frame > 10 {
                 let mut img = get_screen_data();
-                let (w, h) = (img.width as usize, img.height as usize);
-                let rows: Vec<Vec<u8>> = img.bytes.chunks(w * 4).map(|r| r.to_vec()).collect();
-                for (i, r) in rows.iter().rev().enumerate().take(h) {
-                    img.bytes[i * w * 4..(i + 1) * w * 4].copy_from_slice(r);
-                }
                 for px in img.bytes.chunks_mut(4) {
                     px[3] = 255;
                 }
@@ -574,7 +570,7 @@ fn push_preview(l: &Level, t: f32, origin: Vec2, s: f32) {
     let mut cam = Camera2D::from_display_rect(Rect::new(0.0, 0.0, W, H));
     // map the whole level into a box at `origin` with scale `s` by changing
     // the camera target/zoom so world (0..W,0..H) lands in that sub-rect.
-    cam.zoom = vec2(2.0 / W * s, -2.0 / H * s);
+    cam.zoom = vec2(2.0 / W * s, 2.0 / H * s);
     let centre = vec2(W / 2.0, H / 2.0);
     let box_centre = origin + vec2(W * s, H * s) / 2.0;
     cam.target = centre - (box_centre - centre) / s;
@@ -601,6 +597,7 @@ fn push_preview(l: &Level, t: f32, origin: Vec2, s: f32) {
     draw::hero(l.player, 1.0, false, 0.0, 0.0, t);
     // restore
     let mut main = Camera2D::from_display_rect(Rect::new(0.0, 0.0, W, H));
+    main.zoom.y = -main.zoom.y;
     main.viewport = cam.viewport;
     set_camera(&main);
     draw::set_scale(saved);
