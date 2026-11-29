@@ -16,6 +16,25 @@ use macroquad::prelude::*;
 use sound::{Sfx, Sounds};
 use store::Store;
 
+/// Write panics to <data dir>/crash.log as well as stderr. On Windows release
+/// builds there is no console, so without this a crash is silent.
+fn install_crash_log() {
+    let default = std::panic::take_hook();
+    std::panic::set_hook(Box::new(move |info| {
+        let dir = store::data_dir();
+        let _ = std::fs::create_dir_all(&dir);
+        let msg = format!(
+            "Girder Panic {} crashed ({} {}):\n{}\n",
+            env!("CARGO_PKG_VERSION"),
+            std::env::consts::OS,
+            std::env::consts::ARCH,
+            info
+        );
+        let _ = std::fs::write(dir.join("crash.log"), &msg);
+        default(info);
+    }));
+}
+
 fn window_conf() -> Conf {
     Conf {
         window_title: "Girder Panic".to_owned(),
@@ -206,8 +225,14 @@ fn draw_title_page(t: f32, store: &Store, builtins: &[Level]) {
     draw::text_c("A RUST ARCADE GAME  -  ALL ART IS DRAWN IN CODE", W / 2.0, 610.0, 11.0, draw::DIM);
 }
 
-#[macroquad::main(window_conf)]
-async fn main() {
+fn main() {
+    // installed before the window/GL context is created, so start-up
+    // failures (no OpenGL, no display) get logged too
+    install_crash_log();
+    macroquad::Window::from_config(window_conf(), game_main());
+}
+
+async fn game_main() {
     let args: Vec<String> = std::env::args().collect();
     let shot_mode = args.iter().position(|a| a == "--screenshot").map(|i| args.get(i + 1).cloned());
     let mut sounds = Sounds::load(args.iter().any(|a| a == "--mute")).await;

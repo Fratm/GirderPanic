@@ -23,7 +23,7 @@ pub struct Store {
     pub scores: Vec<ScoreEntry>,
 }
 
-fn data_dir() -> PathBuf {
+pub fn data_dir() -> PathBuf {
     if let Ok(d) = std::env::var("GIRDER_PANIC_DIR") {
         return PathBuf::from(d);
     }

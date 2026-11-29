@@ -94,7 +94,8 @@ Your levels appear in **SELECT LEVEL**, marked with `*`.
 | Windows | `%APPDATA%\girder-panic` |
 
 Set `GIRDER_PANIC_DIR` to put the data somewhere else. `scores.txt` holds the
-leaderboard and `levels/*.lvl` holds your levels.
+leaderboard and `levels/*.lvl` holds your levels. If the game crashes,
+including at start-up before the window appears, the error is written to `crash.log` there.
 
 ## Level file format
 
